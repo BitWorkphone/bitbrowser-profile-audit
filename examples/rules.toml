@@ -1,0 +1,5 @@
+# Copy, edit, then run: python profile_audit.py --rules rules.toml
+name_pattern = '^(CL|QA|DEV)-[a-z0-9-]+$'
+require_note = true
+max_name_length = 32
+secret_words = ["password", "passwd", "pwd", "2fa", "secret", "token"]
